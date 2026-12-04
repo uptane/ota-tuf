@@ -1,7 +1,7 @@
 addSbtPlugin("com.eed3si9n" % "sbt-buildinfo" % "0.14.0")
 addSbtPlugin("com.github.sbt" % "sbt-native-packager" % "1.13.0")
 addSbtPlugin("com.github.sbt" % "sbt-pgp" % "2.4.0")
-addSbtPlugin("ch.epfl.scala" % "sbt-bloop" % "2.1.3")
+addSbtPlugin("ch.epfl.scala" % "sbt-bloop" % "2.1.4")
 addSbtPlugin("com.github.sbt" % "sbt-git" % "3.0.0")
 addSbtPlugin("com.github.sbt" % "sbt-release" % "1.6.0")
 addSbtPlugin("org.xerial.sbt" % "sbt-sonatype" % "3.12.2")
