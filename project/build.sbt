@@ -1,3 +1,3 @@
-libraryDependencies += "software.amazon.awssdk" % "s3" % "2.59.16"
+libraryDependencies += "software.amazon.awssdk" % "s3" % "2.60.1"
 
 libraryDependencies += "org.apache.commons" % "commons-compress" % "1.28.0"
