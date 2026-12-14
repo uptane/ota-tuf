@@ -9,6 +9,6 @@ libraryDependencies ++= {
     "com.softwaremill.sttp.client4" %% "slf4j-backend" % "4.1.6",
     "org.slf4j" % "slf4j-api" % "1.7.16" % "provided",
     "com.azure" % "azure-storage-blob" % "12.37.2",
-    "com.azure" % "azure-identity" % "1.19.0"
+    "com.azure" % "azure-identity" % "1.19.1"
   )
 }
